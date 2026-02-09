@@ -1,0 +1,7 @@
+class Highest {
+    public static void main(String[] args) {
+        int a = 4, b = 9, c = 6;
+        int max = a > b ? (a > c ? a : c) : (b > c ? b : c);
+        System.out.print(max);
+    }
+}
